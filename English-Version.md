@@ -35,9 +35,9 @@ var menu = new tui.component.ContextMenu(document.querySelector('#fl'));
 
 **[Step 4-1]** Set the data to create the context menu.
  * title : `string` Each menu name
- * command : `string` Key value of each menu
- * seperator : `boolean` Whether to use menu separators
- * menu : `Array.<object>` Submenu of each menu
+ * command : `string` Key value of each menu (optional)
+ * seperator : `boolean` Whether to use menu separators (optional)
+ * menu : `Array.<object>` Submenu of each menu (optional)
 
 ```js
 var menuData = [
@@ -57,7 +57,7 @@ var menuData = [
 
 ```js
 function handleClick(e, cmd) {
-    console.log(cmd);
+    console.log(cmd); // title or command of menu data
 }
 ```
 
