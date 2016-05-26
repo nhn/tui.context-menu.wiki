@@ -34,9 +34,9 @@ var menu = new tui.component.ContextMenu(document.querySelector('#fl'));
 
 **[Step 4-1]** 컨텍스트 메뉴를 생성하기 위한 데이터를 세팅합니다.
  * title : `string` 각 메뉴명
- * command : `string` 각 메뉴에 대한 키 값
- * seperator : `boolean` 메뉴 구분자 사용 여부
- * menu : `Array.<object>` 각 메뉴의 서브 메뉴
+ * command : `string` 각 메뉴에 대한 키 값 (옵션)
+ * seperator : `boolean` 메뉴 구분자 사용 여부 (옵션)
+ * menu : `Array.<object>` 각 메뉴의 서브 메뉴 (옵션)
 
 ```js
 var menuData = [
@@ -55,7 +55,7 @@ var menuData = [
 **[Step 4-2]** 커스텀 이벤트에 대한 콜백 함수를 선언합니다.
 ```js
 function handleClick(e, cmd) {
-    console.log(cmd);
+    console.log(cmd); // 메뉴 데이터의 title 또는 command 값
 }
 ```
 
