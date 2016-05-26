@@ -57,7 +57,7 @@ var menuData = [
 
 ```js
 function handleClick(e, cmd) {
-    console.log(cmd); // title or command of menu data
+    console.log(cmd); // title or command value of menu data
 }
 ```
 
