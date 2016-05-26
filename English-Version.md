@@ -27,13 +27,13 @@ Try to create the context menu in the following order.
 <div id="target"></div>
 ```
 
-**[Step 2]** Create a instance of ContextMenu.
+**[Step 3]** Create a instance of ContextMenu.
 
 ```js
 var menu = new tui.component.ContextMenu(document.querySelector('#fl'));
 ```
 
-**[Step 3]** Set the data to create the context menu.
+**[Step 4-1]** Set the data to create the context menu.
  * title : `string` Each menu name
  * command : `string` Key value of each menu
  * seperator : `boolean` Whether to use menu separators
@@ -53,7 +53,7 @@ var menuData = [
 ]
 ```
 
-**[Step 4]** Declare a callback function for the custom event.
+**[Step 4-2]** Declare a callback function for the custom event.
 
 ```js
 function handleClick(e, cmd) {
@@ -61,7 +61,7 @@ function handleClick(e, cmd) {
 }
 ```
 
-**[Step 5]** Pass the following parameter to add the context menu.
+**[Step 4-3]** Pass the following parameter to add the context menu.
  * arguments[0] : `string` Element selector to create the context menu
  * arguments[1] : `function` Callback function for the custom event
  * arguments[2] : `Array` Menu data
