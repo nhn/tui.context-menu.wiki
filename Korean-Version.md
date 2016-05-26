@@ -32,7 +32,7 @@
 var menu = new tui.component.ContextMenu(document.querySelector('#fl'));
 ```
 
-**[Step 4]** 컨텍스트 메뉴를 생성하기 위한 데이터를 세팅합니다.
+**[Step 4-1]** 컨텍스트 메뉴를 생성하기 위한 데이터를 세팅합니다.
  * title : `string` 각 메뉴명
  * command : `string` 각 메뉴에 대한 키 값
  * seperator : `boolean` 메뉴 구분자 사용 여부
@@ -52,14 +52,14 @@ var menuData = [
 ]
 ```
 
-**[Step 5]** 커스텀 이벤트에 대한 콜백 함수를 선언합니다.
+**[Step 4-2]** 커스텀 이벤트에 대한 콜백 함수를 선언합니다.
 ```js
 function handleClick(e, cmd) {
     console.log(cmd);
 }
 ```
 
-**[Step6]** 다음 매개변수를 넘겨 컨텍스트 메뉴를 생성합니다.
+**[Step 4-3]** 다음 매개변수를 넘겨 컨텍스트 메뉴를 생성합니다.
  * arguments[0] : `string` 컨텍스트 메뉴를 생성할 앨리먼트 셀렉터
  * arguments[1] : `function` 커스텀 이벤트 콜백 함수
  * arguments[2] : `Array` 메뉴 데이터
