@@ -74,7 +74,7 @@ You can see the action from [Sample Page](https://nhnent.github.io/tui.component
 
 ### How to remove the context menu
 
-** If you remove the menu only**
+**If you remove the menu only**
 ```js
 menu.unregister('#target');
 ```
