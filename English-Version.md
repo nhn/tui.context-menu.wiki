@@ -1,5 +1,3 @@
-## ContextMenu v1.0.0
-
 The **context menu** is generated when you click the right mouse button on a specific element.  
 When you select each menu, or click outside of the area where the menu closes.
 
